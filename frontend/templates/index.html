@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵 Emotion Music Player</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1><i class="fas fa-music"></i> Emotion Music Player</h1>
+            <p>AI-powered music that matches your mood</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Video Feed -->
+            <div class="video-section">
+                <div class="video-container">
+                    <img id="videoFeed" src="" alt="Camera Feed" />
+                    <div class="video-overlay">
+                        <div id="emotionDisplay" class="emotion-display">
+                            <i class="fas fa-smile"></i>
+                            <span>Detecting...</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Controls -->
+                <div class="controls">
+                    <button id="startBtn" class="btn btn-primary">
+                        <i class="fas fa-play"></i> Start Detection
+                    </button>
+                    <button id="stopBtn" class="btn btn-secondary" disabled>
+                        <i class="fas fa-stop"></i> Stop Detection
+                    </button>
+                    <button id="stopMusicBtn" class="btn btn-danger">
+                        <i class="fas fa-pause"></i> Stop Music
+                    </button>
+                    <button id="nextSongBtn" class="btn btn-warning">
+                        <i class="fas fa-forward"></i> Next Song
+                    </button>
+                </div>
+            </div>
+
+            <!-- Music Player -->
+            <div class="music-section">
+                <div class="music-player">
+                    <div class="album-art">
+                        <div id="emotionIcon" class="emotion-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="track-info">
+                        <h3 id="currentEmotion">Ready to Play</h3>
+                        <p id="currentSong">Select an emotion to start</p>
+                    </div>
+                    
+                    <div class="visualizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                </div>
+
+                <!-- Emotion Stats -->
+                <div class="emotion-stats">
+                    <h4>Emotion History</h4>
+                    <div class="stats-grid">
+                        <div class="stat-item" data-emotion="happy">
+                            <i class="fas fa-laugh"></i>
+                            <span>Happy</span>
+                            <div class="count">0</div>
+                        </div>
+                        <div class="stat-item" data-emotion="sad">
+                            <i class="fas fa-sad-tear"></i>
+                            <span>Sad</span>
+                            <div class="count">0</div>
+                        </div>
+                        <div class="stat-item" data-emotion="angry">
+                            <i class="fas fa-angry"></i>
+                            <span>Angry</span>
+                            <div class="count">0</div>
+                        </div>
+                        <div class="stat-item" data-emotion="surprise">
+                            <i class="fas fa-surprise"></i>
+                            <span>Surprise</span>
+                            <div class="count">0</div>
+                        </div>
+                        <div class="stat-item" data-emotion="neutral">
+                            <i class="fas fa-meh"></i>
+                            <span>Neutral</span>
+                            <div class="count">0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div id="statusMessage">Ready to start emotion detection</div>
+            <div class="connection-status">
+                <i id="connectionIcon" class="fas fa-circle"></i>
+                <span id="connectionText">Disconnected</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
