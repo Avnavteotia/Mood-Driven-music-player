@@ -13,7 +13,7 @@ Thank you for your interest in contributing!
 ## Development Setup
 
 ```bash
-git clone https://github.com/yourusername/emotion_music_player.git
+git clone https://github.com/Avnavteotia/Mood-Driven-music-player.git
 cd emotion_music_player
 pip install -r requirements.txt
 ```
@@ -27,3 +27,7 @@ pip install -r requirements.txt
 ## Reporting Issues
 
 Use GitHub Issues to report bugs or suggest features.
+
+## Maintainer
+
+**Avnav Teotia** - [@Avnavteotia](https://github.com/Avnavteotia)

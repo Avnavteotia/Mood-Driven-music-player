@@ -190,4 +190,11 @@ Modify `backend/config.py` to customize:
 
 ---
 
+## 👨‍💻 Author
+
+**Avnav Teotia**
+- GitHub: [@Avnavteotia](https://github.com/Avnavteotia)
+
+---
+
 **Built with ❤️ for emotion-driven music experiences**
